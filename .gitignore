@@ -1,0 +1,4 @@
+agenda
+*.o
+agenda.txt
+.vscode/
